@@ -1,7 +1,3 @@
-# HadoopNote
-The hadoop note [https://github.com/twilighthook/HadoopNote/wiki]
-
-
 這篇文章主要是教如何安裝hadoop，在上方的wiki連結有一些hadoop或是HDFS的一些文章(((持續更新中
 
 ***
