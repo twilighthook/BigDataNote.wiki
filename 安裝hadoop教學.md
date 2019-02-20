@@ -47,9 +47,40 @@ sudo hostname master
 接下來新增IP和主機名稱的對應<br>
 ```
 sudo vim /etc/hosts
-10.240.0.4 master
-10.240.0.5 slave1
+192.168.100.100 master
+192.168.100.101 slave1
 ```
+在這裡可以用
+```
+ip addr
+```
+來得知ip位置
+
 
 ## 3. 設定SSH連線
+master必須使用SSH經金鑰認證，將工作分配給各個slave，要產生一組key，作為SSH密碼登入。
 
+此時先安裝SSH
+```
+sudo apt-get install ssh
+```
+
+安裝完成後就生成一組金鑰
+```
+ssh-keygen -t rsa -P ""
+```
+
+並且將金鑰複製給slave1
+```
+cp ~/.ssh/id_rsa.pub ~/.ssh/authorized_keys
+scp -r ~/.ssh slave1:~/
+```
+
+設定完後，用 master 試試可否連線至 slave1，成功的話就會看到 @ 後面變成 slave1 了
+```
+ssh slave1
+```
+
+## 4. 安裝JAVA
+
+## 5. 安裝hadoop
