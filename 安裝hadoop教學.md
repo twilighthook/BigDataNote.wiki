@@ -82,5 +82,20 @@ ssh slave1
 ```
 
 ## 4. 安裝JAVA
-
+可以用下面這段安裝default的JAVA
+```
+sudo apt install default-jdk
+```
+安裝後可以用指令查看JAVA安裝版本
+```
+java -version
+```
 ## 5. 安裝hadoop
+這邊安裝的是hadoop3.2.0版本
+[可以先到官網下載](https://www.apache.org/dyn/closer.cgi/hadoop/common/hadoop-3.2.0/hadoop-3.2.0-src.tar.gz)
+接下來就可以開始安裝了
+安裝前先到要安裝的位置
+```
+sudo tar -zxvf hadoop-2.6.0.tar.gz
+```
+然後需要一個位置放hdfs(分散式儲存系統)
