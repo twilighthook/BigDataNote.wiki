@@ -1,8 +1,8 @@
-這篇文章主要是教如何安裝hadoop，在上方的wiki連結有一些hadoop或是HDFS的一些文章(((持續更新中
+這篇文章主要是教如何安裝分布式Hadoop，在上方的wiki連結有一些hadoop或是HDFS的一些文章(((持續更新中
 
 ***
 
-在安裝hadoop前，須先了解hadoop是一個分散式架構，它本身是一個主從式架構(master-slave)，由master下達指令，讓slave運行達到分散式運行，藉此增加處理效能<br>
+在安裝Hadoop前，須先了解Hadoop是一個分散式架構，它本身是一個主從式架構(master-slave)，由master下達指令，讓slave運行達到分散式運行，藉此增加處理效能<br>
 所以在實作時需要有兩台以上的電腦，可以用vm代替，此文章的demo是用linux(ubuntu)在VMware上實作<br>
 
 ## 1. 新增用戶群組<br>
