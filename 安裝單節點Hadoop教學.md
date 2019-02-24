@@ -1,9 +1,9 @@
 Hadoop安裝總共分成三種：
-1. 單機模式(Standalone mode, local mode)
+1. 單機模式(Standalone mode, local mode)<br>
 　　這種模式下不會有背景城市運行在JVM中。單機模式適合用於開發MapReduce程式，因為易於測試與除錯。
-2. 偽分散模式(Pseudo-distributed mode)
+2. 偽分散模式(Pseudo-distributed mode)<br>
 　　Hadoop服務運行於本機，可以模擬成小規模的叢集。
-3. 完全分散模式(Fully distributed mode)
+3. 完全分散模式(Fully distributed mode)<br>
 　　Hadoop服務運行在一座叢集的主機上，真正的hdfs系統。
 
 這篇主要是安裝單節點的Hadoop教學，與分散式的不同，單機模式只需設定最基本的參數就能運行測試文件。
