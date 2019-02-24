@@ -6,9 +6,12 @@ Hadoop安裝總共分成三種：
 3. 完全分散模式(Fully distributed mode)<br>
 　　Hadoop服務運行在一座叢集的主機上，真正的hdfs系統。
 
+***
+
+
 這篇主要是安裝單節點的Hadoop教學，與分散式的不同，單機模式只需設定最基本的參數就能運行測試文件。
 
-1. 安裝java和Hadoop
+## 1. 安裝java和Hadoop
 可以用下面這段安裝default的JAVA
 ```
 sudo apt install default-jdk
@@ -30,7 +33,7 @@ sudo mkdir tmp hdfs hdfs/name hdfs/data
 這裡可用sudo chown hadoop(user name) *
 將全部的資料夾給予hadoop使用者
 
-2. 設置java和Hadoop環境Path
+## 2. 設置java和Hadoop環境Path
 ```
 sudo vim ~/.bashrc
 ```
@@ -53,7 +56,7 @@ sudo vim /opt/hadoop/etc/hadoop/hadoop-env.sh
 export JAVA_HOME=/usr/lib/jvm/java-8-openjdk-amd64
 ```
 
-3. 建立test資料夾
+## 3. 建立test資料夾
 ```
 sudo mkdir test test/input test/output
 ```
