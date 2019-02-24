@@ -18,7 +18,10 @@ sudo passwd hadoopuser
 
 接下來切換至 hadoopuser設定SSH網路協定<br>
 在這邊要先將hadoopuser加入sudoers文件才有權限設置<br>
-(修改文件前先安裝vim     sudo apt-get install vim)<br>
+(修改文件前先安裝vim)
+```
+sudo apt-get install vim
+```
 進到超級使用者權限->增加文件修改權限
 ```
 su –
