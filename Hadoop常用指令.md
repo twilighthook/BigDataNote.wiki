@@ -29,7 +29,7 @@ hadoop fs -ls -R /
 hadoop fs -mkdir /folder_name
 ```
 
-* 在hdfs移除資料
+* 在hdfs移除資料(或資料夾)
 ```
 hadoop fs -rm (-r) {filename}
 ```
