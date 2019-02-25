@@ -36,4 +36,4 @@ hadoop jar DoTempMapReduce.jar DoTempMapReduce /MapReduce/Input/LasTempData.txt 
  2018	103
  2019	58
 ```
-就代表程式執行成功
+這就是我們主要要輸出的內容，歷年溫度的最高溫
