@@ -1,4 +1,14 @@
-在安裝Hadoop前，須先了解Hadoop是一個分散式架構，它本身是一個主從式架構(master-slave)，由master下達指令，讓slave運行達到分散式運行，藉此增加處理效能<br>
+Hadoop安裝總共分成三種：
+1. 單機模式(Standalone mode, local mode)<br>
+　　這種模式下不會有背景城市運行在JVM中。單機模式適合用於開發MapReduce程式，因為易於測試與除錯。
+2. 偽分散模式(Pseudo-distributed mode)<br>
+　　Hadoop服務運行於本機，可以模擬成小規模的叢集。
+3. 完全分散模式(Fully distributed mode)<br>
+　　Hadoop服務運行在一座叢集的主機上，真正的hdfs系統。
+
+***
+
+Hadoop是一個分散式架構，它本身是一個主從式架構(master-slave)，由master下達指令，讓slave運行達到分散式運行，藉此增加處理效能<br>
 所以在實作時需要有兩台以上的電腦，可以用vm代替，此文章的demo是用linux(ubuntu)在VMware上實作<br>
 
 ## 1. 新增用戶群組<br>
