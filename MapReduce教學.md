@@ -158,4 +158,5 @@ public class DoTempMapReduce {
 
 }
 ```
-這邊的arg[0]和arg[1]兩個參數是要在hadoop的指令下運行的，第一個是hdfs之下的input第二個則是output
+這邊的arg[0]和arg[1]兩個參數是要在hadoop的指令下運行的，第一個是hdfs之下的input第二個則是output<br>
+在執行時需要把它包裝成jar檔，才能在hadoop環境下執行
