@@ -20,7 +20,8 @@ http://{your_ip}:9870/explorer.html#/<br>
 
 ## 2. 執行MapReduce
 
-接下來可以開始執行MapReduce了，假如class在某個package之下要指定，EX:com.test.DoTempMapReduce
+接下來可以開始執行MapReduce了<br>
+(假如class在某個package之下要指定，EX : com.test.DoTempMapReduce)
 ```
 hadoop jar DoTempMapReduce.jar DoTempMapReduce /MapReduce/Input/LasTempData.txt /MapReduce/Result
 ```
