@@ -1,3 +1,5 @@
+[Hadoop API讀取資料](https://github.com/twilighthook/HadoopNote/tree/master/readData)
+
 ## 1. 用HADOOP URL讀取檔案
 要讀取Hadoop資料可以藉由java.net.URL開啟一個資料流。
 ```
