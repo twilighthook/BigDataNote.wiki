@@ -13,7 +13,9 @@ hadoop fs -put LasTempData.txt /MapReduce/Input
 ***
 
 我們可以到console看一下檔案是否有配置上去<br>
-http://192.168.244.136:9870/explorer.html#/<br>
+```
+http://{your_ip}:9870/explorer.html#/<br>
+```
 這是Hadoop內建的console，提供了蠻多hdfs內的狀態
 
 ## 2. 執行MapReduce
