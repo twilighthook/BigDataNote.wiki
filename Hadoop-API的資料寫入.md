@@ -45,7 +45,7 @@ public class FileSystemCopy {
 
 }
 ```
-[code下載位置](https://github.com/twilighthook/HadoopNote/tree/master/putData)<br>_
+[code下載位置](https://github.com/twilighthook/HadoopNote/tree/master/putData)<br>
 這段code可以讓文件上傳至hdfs位置<br>
 除此之外outputstream也有提供一個管道可以直接寫入資料，在每日檔案更新時可以使用<br>
 就是使用[append](https://hadoop.apache.org/docs/r3.2.0/hadoop-project-dist/hadoop-common/filesystem/filesystem.html#FSDataOutputStream_append.28Path_p.2C_int_bufferSize.2C_Progressable_progress.29)
