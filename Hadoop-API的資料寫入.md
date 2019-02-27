@@ -1,4 +1,4 @@
-在FileSystem中有許多方法可以用來寫入資料，最簡單的方式可以使用FileSystem.OutputStream的方式來實作：
+在FileSystem中有許多方法可以用來寫入資料，最簡單的方式可以使用FileSystem.OutputStream.Create的方式來實作：
 ```
 FSDataOutputStream create(Path p,
       FsPermission permission,
