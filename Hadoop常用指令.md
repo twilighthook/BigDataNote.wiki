@@ -39,3 +39,15 @@ hadoop fs -rm (-r) {filename}
 hadoop fs -put {local file or dir} {hdfs dir}
 ```
 
+***
+
+### 4. hdfs之間檔案的複製 
+* 複製檔案從A到B
+```
+hadoop fs -cp {hdfsFrom} {hdfsTo}
+```
+
+*平行複製檔案
+```
+hadoop distcp {hdfsFrom} {hdfsTo}
+```
