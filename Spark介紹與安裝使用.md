@@ -44,3 +44,11 @@ Welcome to
          
 ```
 ***
+安裝完成後就可以使用shell來實現程式實作<br>
+* Python版本的shell : PySpark
+```
+bin/pyspark
+* Scala版本的shell
+```
+bin/spark-shell
+```
