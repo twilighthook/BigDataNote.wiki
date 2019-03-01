@@ -48,6 +48,7 @@ Welcome to
 * Python版本的shell : PySpark
 ```
 bin/pyspark
+```
 * Scala版本的shell
 ```
 bin/spark-shell
