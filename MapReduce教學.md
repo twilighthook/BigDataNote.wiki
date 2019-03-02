@@ -48,16 +48,6 @@ Mapper主要的功能就是將資料做前置處理切割，把他變成我們�
 MapReduce的程式碼主要分成三個：Mapper、Redcuer、MapReduce<br>
 我們先來實作Mapper
 ```
-package com.test.hadoop;
-
-import java.io.IOException;
-import java.util.regex.Pattern;
-
-import org.apache.hadoop.io.IntWritable;
-import org.apache.hadoop.io.LongWritable;
-import org.apache.hadoop.io.Text;
-import org.apache.hadoop.mapreduce.Mapper;
-
 public class DoTempMapper extends Mapper<LongWritable, Text, Text, IntWritable> {
 
 	private static final int MISSINGDATA = -9999;
@@ -93,14 +83,6 @@ Mapper的部分主要是在做資料取樣，取得我們要進行Map的資料
 
 接下來是Reduce的部分，要將多個相同key值的資料作處理
 ```
-package com.test.hadoop;
-
-import java.io.IOException;
-
-import org.apache.hadoop.io.IntWritable;
-import org.apache.hadoop.io.Text;
-import org.apache.hadoop.mapreduce.Reducer;
-
 public class DoTempReducer extends Reducer<Text, IntWritable, Text, IntWritable> {
 	
 	@Override
@@ -122,15 +104,6 @@ public class DoTempReducer extends Reducer<Text, IntWritable, Text, IntWritable>
 
 最後是將兩個合併
 ```
-package com.test.hadoop;
-
-import org.apache.hadoop.fs.Path;
-import org.apache.hadoop.io.IntWritable;
-import org.apache.hadoop.io.Text;
-import org.apache.hadoop.mapreduce.Job;
-import org.apache.hadoop.mapreduce.lib.input.FileInputFormat;
-import org.apache.hadoop.mapreduce.lib.output.FileOutputFormat;
-
 public class DoTempMapReduce {
 	
 	public static void main(String[] args) throws Exception{
