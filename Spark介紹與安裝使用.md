@@ -53,3 +53,7 @@ bin/pyspark
 ```
 bin/spark-shell
 ```
+***
+在開發Spark程式時，大多會選用Scala來進行實作<br>
+可以到[Scala官網](http://scala-ide.org/)下載他們的eclipse IDE<br>
+再下載需要的[jar檔](https://mvnrepository.com/artifact/org.apache.spark/spark-core)進行開發
