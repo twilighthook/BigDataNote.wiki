@@ -32,7 +32,7 @@ Mapper主要的功能就是將資料做前置處理切割，把他變成我們�
 
 ***
 
-在此教學開始前，先下載[Apache-Hadoop](https://mvnrepository.com/artifact/org.apache.hadoop/hadoop-mapreduce-client-core/3.2.0)的jar檔匯入封包<br>
+在此教學開始前，可以先配置hadoop的開發環境或是下載[Apache-Hadoop](https://mvnrepository.com/artifact/org.apache.hadoop/hadoop-mapreduce-client-core/3.2.0)的jar檔匯入封包<br>
 之後就可以開始寫code了
 
 ***
