@@ -3,7 +3,7 @@ Spark是一個為了開發速度和泛用為目的的叢級運算平台。<br>
 也提供一些資料工程或是資料科學的套件或是函式庫可以使用。<br>
 
 ## Spark對於資料工程
-Spark提供他的kernel的許多功能，也有他最主要的RDD(Resilient Distributed Dataset，彈性分散式資料集)，可以大幅的加快處理速度。<br>
+Spark提供他的kernel的許多功能，也有他最主要的RDD(Resilient Distributed Dataset，彈性分散式資料集)，可以大幅的加快處理速度，這也是他最主要的處理系統。<br>
 本身也可以用來做大數據的ETL的實作，他本身也提供了map、filter、reduce...等的實作方式，也可以配合Hadoop的hdfs做數據處理。
 ## Spark對於資料科學
 對於資料科學而言Spark提供了一個MLlib，可以使用分類、迴歸、分群...等的機器學習元素，也能外部呼叫Matlab或R等的機器學習語言。
