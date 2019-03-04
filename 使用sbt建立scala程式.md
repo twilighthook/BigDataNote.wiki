@@ -86,11 +86,16 @@ compiler
 目的是將scala檔做編譯<br>
 接下來再輸入
 ```
-runMain test one.txt result
+runMain test [one.txt](https://github.com/twilighthook/BigDataNote/blob/master/Spark/one.txt) result
 ```
 之後看到console顯示success<br>
 會在此目錄底下出現一個result的資料夾<br>
 裡面就有success的訊息和結果了
+```
+(banana,4)
+(hello,2)
+(apple,3)        
+```
 ***
 而要在Spark執行scala就要先把專案打包成jar在丟到Spark環境執行
 ```
