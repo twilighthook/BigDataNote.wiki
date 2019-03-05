@@ -49,3 +49,15 @@ withReplacement:樣本是否可以重複抽取而重複、num:取樣數量、see
 val test = input.sample(false , 100)
 ```
 test會取到100個input中的數據，並回傳陣列型態
+* union()
+會進行RDD的聯集
+```
+a:{1,2.3}
+b:{3,4,5}
+a.union(b) : {2,3,1,3,4,5}
+```
+* groupByKey([tackNum])
+tackNum : 可傳入任務數量
+可以將數組依據相同的key進行value合併
+* reduceByKey(func , [tackNum])
+可以將數組依據相同的key進行value的function操作
