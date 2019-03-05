@@ -1,6 +1,18 @@
 RDD主要分成兩種操作，轉換(Transformation)和行動(Actions)操作。轉換操作指的是對已存在的RDD或資料操作，並回傳一個新的RDD( 例如map()或是filter() )，行動操作則是做檔案中的運算( 例如first()或是count() )，並回傳RDD以外的資料型態。<br>
 對於Spark來講處理轉換和操作機制差別很大，有些會關係到資源被占用的多寡，所以分別兩者之間的差異是蠻重要的。
 
+# RDD建立
+***
+用既有數列生成RDD
+```
+val num = sc.parallelize(1 to 10 , 3)
+```
+建立1~10的數列，並指定分布在3個分布點，第二個參數可省略
+***
+用既有檔案生成RDD
+```
+val file = sc.textFile("hdfs://localhost:port/~")
+```
 # 轉換(Transfomations)操作
 ***
 轉換操作是對既有的資料或RDD操作並回傳RDD，例如下者：
