@@ -13,10 +13,27 @@ inputRDD, filterRDD都是RDD型態的配置
 其他也有一些function回傳的是RDD<br>
 * map(func):經由func函式處理後，回傳新的數據結構
 * flatMap(func):和map()相似，但回傳數據只有扁化後的型態，因為是先做map在做flatten
+```
+val input : {"hello world" , "rdd"}
+經過filter(line => line.split(" "))<br>
+map回傳{ [ "hello" , "world" ] , [ "rdd" ] }<br>
+flatMap回傳{ "hello" , "world" , "rdd" }
+```
 * filter(func):經由func函式，找到對應為true的資料回傳
+```
+val test1 = List.range(1, 10)
+val test2 = test.filter(_ % 2 == 0)
+test2 = (2,4,6,8)
+```
 * sample(withReplacement, frac, seed):根據給的seed，回傳其中的frac數據
+withReplacement:是否取代原數據、frac:取樣比例、seed:亂數種子
 ```
 val test = input.sample(false , 0.5)
 ```
-test會得到input隨機50%的數據
-* eeeee
+test會得到input隨機50%左右的數據(因為是用 Bernoulli sampling的算法，不能確定會取樣多少個)
+* takeSample(withReplacement, num, seed)
+withReplacement:是否取代原數據、num:取樣數量、seed:亂數種子
+```
+val test = input.sample(false , 100)
+```
+test會取到100個input中的數據，並回傳陣列型態
