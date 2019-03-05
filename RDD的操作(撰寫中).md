@@ -30,7 +30,7 @@ withReplacement:是否取代原數據、frac:取樣比例、seed:亂數種子
 ```
 val test = input.sample(false , 0.5)
 ```
-test會得到input隨機50%左右的數據(因為是用 Bernoulli sampling的算法，不能確定會取樣多少個)
+test會得到input隨機50%左右的數據(因為是用 Bernoulli sampling的算法，不能確定會取樣多少個，每個樣本都是50%被抽取機率)
 * takeSample(withReplacement, num, seed)
 withReplacement:是否取代原數據、num:取樣數量、seed:亂數種子
 ```
