@@ -26,7 +26,7 @@ val test2 = test.filter(_ % 2 == 0)
 test2 = (2,4,6,8)
 ```
 * sample(withReplacement, frac, seed):根據給的seed，回傳其中的frac數據
-withReplacement:是否取代原數據、frac:取樣比例、seed:亂數種子
+withReplacement:樣本是否可以重複抽取而重複、frac:取樣比例、seed:亂數種子
 ```
 val test = input.sample(false , 0.5)
 ```
