@@ -66,7 +66,15 @@ tackNum : 可傳入任務數量
 和上面的reduceByKey相似，但回傳的是MAP型態並不是RDD，對於避免分布式資料的負荷可以使用此函式
 * join(otherDataset , [taskNum])
 加入其他資料集，(K,M).join((K,N)) = (K,(M+N))，並且依照key合併
+* groupWith(otherDataset , [taskNum])
+(K,M).join((K,N)) = (K,Seq(M),Seq(N))
+* cartesian(otherDataset)
+算出兩個資料集的笛卡爾積
+
+# 動作(Actions)操作
+
 ***
+
 # 資料集處理範例
 ```
 map1 = Map(1 -> 2 , 2 -> 4 , 3 -> 8)
@@ -74,6 +82,6 @@ map2 = Map(1 -> 3 , 2 -> 5 , 4 -> 2)
 ```
 依照相同key做sum
 ```
-(map1.toList ++ map2.toList).groupBy(_._1).map(case(k,v) => -> v.map(_._2).sum)
-(map1.toSeq++ map2.toSeq).groupBy(_._1).map(case(k,v) => -> v.map(_._2).sum)
+(map1.toList ++ map2.toList).groupBy(_._1).map(case(k,v) => k -> v.map(_._2).sum)
+(map1.toSeq ++ map2.toSeq).groupBy(_._1).map(case(k,v) => k -> v.map(_._2).sum)
 ```
