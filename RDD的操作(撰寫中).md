@@ -9,9 +9,9 @@ val num = sc.parallelize(1 to 10 , 3)
 ```
 建立1~10的數列，並指定分布在3個分布點，第二個參數可省略
 ***
-用既有檔案生成RDD
+用既有檔案生成RDD(以hdfs為例)
 ```
-val file = sc.textFile("hdfs://localhost:port/~")
+val file = sc.textFile("hdfs://localhost/~")
 ```
 # 轉換(Transfomations)操作
 ***
