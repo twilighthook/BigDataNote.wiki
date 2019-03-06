@@ -72,8 +72,19 @@ tackNum : 可傳入任務數量
 算出兩個資料集的笛卡爾積
 
 # 動作(Actions)操作
-
+* collect()
+以collection的方式回傳物件，通常皆在filter之使用
+* take(n)
+取出數列前N個，可超過數列數量(只回傳上限)
+* first()
+回傳數列第一個
+* saveAsTextFile(path)
+存數據用toString轉換後到指定位置，可支援hdfs
+* saveAsSequenceFile(path) 
+存數據到指定位置，只限定key-value型態，可支援hdfs
 ***
+Value或是Key-Value的Transformation運算不會提交Job<br>
+Action算式會觸發SparkContext並提交Job
 
 # 資料集處理範例
 ```
