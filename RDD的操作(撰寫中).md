@@ -44,7 +44,8 @@ val test = input.sample(false , 0.5)
 ```
 test會得到input隨機50%左右的數據(因為是用 Bernoulli sampling的算法，不能確定會取樣多少個，每個樣本都是50%被抽取機率)
 * takeSample(withReplacement, num, seed)
-withReplacement:樣本是否可以重複抽取而重複、num:取樣數量、seed:亂數種子
+withReplacement:樣本是否可以重複抽取而重複、num:取樣數量、seed:亂數種子<br>
+在ETL數據要進行先行測試時可以使用，避免浪費大量轉換、抽取時間
 ```
 val test = input.sample(false , 100)
 ```
@@ -56,8 +57,23 @@ a:{1,2.3}
 b:{3,4,5}
 a.union(b) : {2,3,1,3,4,5}
 ```
-* groupByKey([tackNum])
+* groupByKey([taskNum])
 tackNum : 可傳入任務數量
 可以將數組依據相同的key進行value合併
-* reduceByKey(func , [tackNum])
+* reduceByKey(func , [taskNum])
 可以將數組依據相同的key進行value的function操作
+* reduceByKeyLocally()
+和上面的reduceByKey相似，但回傳的是MAP型態並不是RDD，對於避免分布式資料的負荷可以使用此函式
+* join(otherDataset , [taskNum])
+加入其他資料集，(K,M).join((K,N)) = (K,(M+N))，並且依照key合併
+***
+# 資料集處理範例
+```
+map1 = Map(1 -> 2 , 2 -> 4 , 3 -> 8)
+map2 = Map(1 -> 3 , 2 -> 5 , 4 -> 2)
+```
+依照相同key做sum
+```
+(map1.toList ++ map2.toList).groupBy(_._1).map(case(k,v) => -> v.map(_._2).sum)
+(map1.toSeq++ map2.toSeq).groupBy(_._1).map(case(k,v) => -> v.map(_._2).sum)
+```
