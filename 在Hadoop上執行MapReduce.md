@@ -1,4 +1,4 @@
-在上篇文章我們寫好了MapReduce的文章，且準備好了一份txt資料來執行<br>
+在上篇文章我們寫好了[MapReduce的文章](https://github.com/twilighthook/BigDataNote/wiki/MapReduce%E6%95%99%E5%AD%B8)，且準備好了一份txt資料來執行<br>
 這篇就是要來實作在Hadoop下如何運用寫好的code
 
 ***
